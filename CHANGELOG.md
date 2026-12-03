@@ -1,6 +1,6 @@
 # Änderungsprotokoll
 
-## [2.5.5] - noch nicht veröffentlicht
+## [2.5.5] - 2026-12-03
 
 - Farben nur noch in Schwarz, Weiß und Rot.
 - Portlet liegt jetzt in der Gruppe „MGD Tools“.
