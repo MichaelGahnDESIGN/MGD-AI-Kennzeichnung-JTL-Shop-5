@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## [2.5.0] - 2026-12-03
+
+- Einheitliches MGD-Design mit Hell/Dunkel und Umschalter, Konto-Karte ganz oben (Baukasten 1.21.1).
+
 ## [2.4.0] - 2026-12-02
 
 - Neue Karte Konto: Shop mit dem Kundenkonto auf theme.michael-gahn.de verbinden (Baukasten 1.20.0).
