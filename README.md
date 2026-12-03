@@ -52,7 +52,7 @@ Das Plugin verändert keine Bilddatei, brennt keinen Text in ein Bild ein und ve
 - Unterstützung für Produkt-, Kategorie-, Hersteller-, Banner-, Slider- und OPC-Bilder;
 - Integration in den OnPage Composer und optional in dessen JTL-Dateimanager;
 - deutsch- und englischsprachige, barrierearme Kennzeichnungstexte;
-- eigene AI-Philosophie als OPC-Portlet unter **Custom Portlets**;
+- eigene AI-Philosophie als OPC-Portlet unter **MGD Tools**;
 - vollständig lokaler Editor für die AI-Philosophie mit visuellem Modus,
   optionalem HTML-Modus und großen deutschen sowie englischen Textfeldern;
 - eigener, rein lesender Impressum-Tab mit transparenten Herstellerangaben;
@@ -228,7 +228,7 @@ Die optionale Dateimanager-Erweiterung erscheint nur, wenn JTLs lokaler elFinder
 
 ## AI-Philosophie
 
-Unter **Plugins → MGD AI Kennzeichnung → AI-Philosophie** können eine deutsche und eine englische Fassung der eigenen KI-Grundsätze gepflegt werden. Das zugehörige OPC-Portlet befindet sich unter **Custom Portlets → AI-Philosophie**.
+Unter **Plugins → MGD AI Kennzeichnung → AI-Philosophie** können eine deutsche und eine englische Fassung der eigenen KI-Grundsätze gepflegt werden. Das zugehörige OPC-Portlet befindet sich unter **MGD Tools → AI-Philosophie**.
 
 So funktioniert die Bearbeitung:
 

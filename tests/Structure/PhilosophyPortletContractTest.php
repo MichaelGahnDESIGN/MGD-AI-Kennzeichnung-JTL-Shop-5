@@ -177,8 +177,8 @@ final class PhilosophyPortletContractTest extends TestCase
         self::assertIsString($klasse);
 
         self::assertStringContainsString('<Class>AIPhilosophie</Class>', $info);
-        self::assertStringContainsString('<Group>Custom Portlets</Group>', $info);
-        self::assertStringContainsString("protected string \$group = 'Custom Portlets';", $klasse);
+        self::assertStringContainsString('<Group>MGD Tools</Group>', $info);
+        self::assertStringContainsString("protected string \$group = 'MGD Tools';", $klasse);
         self::assertStringContainsString('<Active>1</Active>', $info);
         self::assertStringContainsString('<Filename>philosophy.php</Filename>', $info);
         self::assertFileExists(self::ROOT . '/adminmenu/philosophy.php');

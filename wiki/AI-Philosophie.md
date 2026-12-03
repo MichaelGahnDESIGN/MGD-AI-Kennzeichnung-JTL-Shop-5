@@ -77,7 +77,7 @@ Speichern der Sprachfassungen.
 ## Portlet einsetzen
 
 1. gewünschte OPC-Seite öffnen;
-2. Bereich **Custom Portlets** aufklappen;
+2. Bereich **MGD Tools** aufklappen;
 3. **AI-Philosophie** an die gewünschte Position ziehen;
 4. Vorschau kontrollieren;
 5. OPC-Seite bewusst speichern und veröffentlichen.
