@@ -57,7 +57,7 @@ Drittinhalte und behält die Textfelder als No-JavaScript-Fallback bei. Die
 Darstellungsfunktionen aus Version 1.2.1 und die optionale Herstellernennung
 **supported by: Michael Gahn DESIGN** bleiben erhalten.
 
-Veröffentlichte Installationspakete finden Sie unter [Releases](https://github.com/MichaelGahnDESIGN/MGD-AI-Kennzeichnung-JTL-Shop-5/releases). Verwenden Sie das angehängte Paket `MGD_AI_Kennzeichnung-2.1.4.zip`. Prüfen Sie jeweils den mitgelieferten SHA-256-Wert. Das öffentliche Repository stellt Hinweise bereit, aber keinen Auto-Updater; das Update erfolgt als manueller ZIP-Upload im JTL-Plugin-Manager.
+Veröffentlichte Installationspakete finden Sie unter [Releases](https://github.com/MichaelGahnDESIGN/MGD-AI-Kennzeichnung-JTL-Shop-5/releases). Verwenden Sie das angehängte Paket `MGD_AI_Kennzeichnung-2.5.4.zip`. Prüfen Sie jeweils den mitgelieferten SHA-256-Wert. Das öffentliche Repository stellt Hinweise bereit, aber keinen Auto-Updater; das Update erfolgt als manueller ZIP-Upload im JTL-Plugin-Manager.
 
 ## Hilfe und Sicherheit
 

@@ -187,7 +187,7 @@ final class DisplayAdminContractTest extends TestCase
             'overflow-wrap: anywhere;',
             'word-break: normal;',
             '@media (prefers-color-scheme: light)',
-            '.mgd-display-preview--theme-auto .mgd-display__label { background: rgba(255, 255, 255, var(--mgd-preview-background-opacity)); border-color: rgba(23, 33, 27, .4); color: #17211b; }',
+            '.mgd-display-preview--theme-auto .mgd-display__label { background: rgba(255, 255, 255, var(--mgd-preview-background-opacity)); border-color: rgba(30, 30, 30, .4); color: #1e1e1e; }',
             'prefers-reduced-motion: reduce',
         ] as $expectedCss) {
             self::assertStringContainsString($expectedCss, $stylesheet);

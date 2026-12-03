@@ -28,7 +28,7 @@ Vor dem Dev-Update werden das vorhandene Pluginverzeichnis und die vier Plugin-D
 ## 4. Installation oder Update im Plugin-Manager
 
 1. Im JTL-Backend **Plugins → Plugin-Manager → Upload** öffnen.
-2. Das Releasepaket `MGD_AI_Kennzeichnung-2.1.4.zip` als **manuellen ZIP-Upload** auswählen. Nicht den automatisch erzeugten GitHub-Quellcode verwenden.
+2. Das Releasepaket `MGD_AI_Kennzeichnung-2.5.4.zip` als **manuellen ZIP-Upload** auswählen. Nicht den automatisch erzeugten GitHub-Quellcode verwenden.
 3. Bei einer bestehenden Version die von JTL angebotene Updatefunktion verwenden; sonst nach erfolgreicher Validierung installieren und aktivieren.
 4. Keine Dateien in JTL-Core, NOVA oder OnvisTheme manuell ersetzen.
 5. Die Footer-Nennung bleibt freiwillig.

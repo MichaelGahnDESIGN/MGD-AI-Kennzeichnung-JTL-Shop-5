@@ -67,14 +67,14 @@ final class FrontendAssetContractTest extends TestCase
             . ".mgd-ai-label--theme-auto > .mgd-ai-label__badge,\n"
             . ".mgd-ai-label--theme-dark > .mgd-ai-label__badge {\n"
             . "    color: #fff;\n"
-            . "    background: rgba(17, 24, 39, var(--mgd-ai-background-opacity));",
+            . "    background: rgba(24, 24, 24, var(--mgd-ai-background-opacity));",
             $css,
         );
         self::assertStringContainsString(
             ".mgd-ai-label--theme-light.mgd-ai-label--native,\n"
             . ".mgd-ai-label--theme-light:not([role=\"note\"])::after,\n"
             . ".mgd-ai-label--theme-light > .mgd-ai-label__badge {\n"
-            . "    color: #111827;\n"
+            . "    color: #181818;\n"
             . "    background: rgba(255, 255, 255, var(--mgd-ai-background-opacity));",
             $css,
         );

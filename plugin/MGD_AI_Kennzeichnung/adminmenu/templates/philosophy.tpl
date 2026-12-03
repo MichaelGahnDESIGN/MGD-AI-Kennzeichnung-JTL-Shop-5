@@ -9,7 +9,7 @@
         method="post"
         class="mgd-philosophy-form"
         data-philosophy-form
-        data-philosophy-stylesheet="{$adminUrl|escape:'html':'UTF-8'}philosophy.css?v=1dcc59280deb"
+        data-philosophy-stylesheet="{$adminUrl|escape:'html':'UTF-8'}philosophy.css?v=69df1a39fe0f"
         data-philosophy-module="{$adminUrl|escape:'html':'UTF-8'}js/philosophy-editor.mjs"
     >
         <input type="hidden" name="kPlugin" value="{$pluginId|escape:'html':'UTF-8'}">

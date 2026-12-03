@@ -33,8 +33,8 @@
 }
 .mgd-detail__background {
     background:
-        repeating-linear-gradient(115deg, transparent 0 9px, rgba(255, 255, 255, .65) 9px 10px, transparent 10px 19px, rgba(36, 53, 84, .45) 19px 20px),
-        linear-gradient(135deg, #faac71 0 25%, #f4ce62 25% 43%, #68d2c3 43% 61%, #7c9bea 61% 79%, #d889c2 79% 100%);
+        repeating-linear-gradient(115deg, transparent 0 9px, rgba(255, 255, 255, .65) 9px 10px, transparent 10px 19px, rgba(52, 52, 52, .45) 19px 20px),
+        linear-gradient(135deg, #f07880 0 25%, #f07880 25% 43%, #f07880 43% 61%, #f07880 61% 79%, #9e9e9e 79% 100%);
     inset: 0;
     position: absolute;
 }

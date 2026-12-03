@@ -112,7 +112,7 @@ Die sichtbaren Texte werden je nach Shop- oder Plugin-Sprache auf Deutsch oder E
 
 ### 1. Paket herunterladen
 
-Das Installationspaket heißt `MGD_AI_Kennzeichnung-2.1.4.zip`. Sie finden veröffentlichte Pakete unter [GitHub Releases](https://github.com/MichaelGahnDESIGN/MGD-AI-Kennzeichnung-JTL-Shop-5/releases). Lokal liegen fertige ZIP-Dateien im Hauptprojekt unter `plugin/`. Verwenden Sie immer das angehängte Plugin-ZIP, nicht den automatisch von GitHub erzeugten Quellcode-Download.
+Das Installationspaket heißt `MGD_AI_Kennzeichnung-2.5.4.zip`. Sie finden veröffentlichte Pakete unter [GitHub Releases](https://github.com/MichaelGahnDESIGN/MGD-AI-Kennzeichnung-JTL-Shop-5/releases). Lokal liegen fertige ZIP-Dateien im Hauptprojekt unter `plugin/`. Verwenden Sie immer das angehängte Plugin-ZIP, nicht den automatisch von GitHub erzeugten Quellcode-Download.
 
 Das öffentlich zugängliche Repository stellt Release-Hinweise bereit, aber
 keinen Auto-Updater. Die Aktualisierung erfolgt als **manueller ZIP-Upload** im
@@ -131,7 +131,7 @@ Erstellen Sie vor Installation oder Update mindestens:
 
 1. JTL-Backend öffnen.
 2. **Plugins → Plugin-Manager → Upload** wählen.
-3. `MGD_AI_Kennzeichnung-2.1.4.zip` zuerst auf der getrennten Dev-Installation hochladen.
+3. `MGD_AI_Kennzeichnung-2.5.4.zip` zuerst auf der getrennten Dev-Installation hochladen.
 4. Das Plugin installieren beziehungsweise aktualisieren.
 5. Plugin aktivieren.
 6. Plugin öffnen und die gewünschte Ansicht prüfen. Seit Version 1.3.4 verwendet das Plugin über den ausdrücklich erzeugten JTL-Backend-Renderer dessen tatsächlich aktive Smarty-Engine, verwirft dort gezielt kompilierte Vorlagen dieses Plugins und startet den lokalen Philosophie-Editor JTL-kompatibel im nachgeladenen AJAX-Tab; andere Shop-Caches bleiben unberührt.
@@ -193,7 +193,7 @@ wenn theme.michael-gahn.de nicht erreichbar ist.
 
 ### OPC-Uploads aus Unterordnern
 
-Version 2.2.0 findet zusätzlich alle
+Version 1.5.0 findet zusätzlich alle
 unterstützten Uploads im OPC-Dateispeicher – auch ohne Verwendung auf einer Seite.
 Das schließt beispielsweise `opc/banner/2026`, `opc/bilder/2026` und tiefere
 Unterordner ein. Nach **Sicheren Bildscan starten** wählen Sie die Quelle
@@ -386,7 +386,7 @@ Weitere Details stehen in [Datenschutz und Sicherheit](Dokumentation/Datenschutz
 - ein berechtigtes JTL-Admin-Konto;
 - empfohlen: Standardtemplate NOVA oder ein sauber abgeleitetes NOVA-Child-Theme.
 
-Die Bildausgabe wurde mit Version 2.2.0 unter NOVA sowie OnvisTheme auf Basis NOVA 1.7.1 geprüft. Version 2.2.0 ergänzte den geschützten Impressum-Tab, Version 2.2.0 die globale Darstellung und Transparenz, Version 2.2.0 den vollständig lokalen Philosophie-Editor, Version 2.2.0 die Neucompilierung über JTLs tatsächlich aktive Backend-Smarty-Engine und Version 2.2.0 den zuverlässigen Editorstart im AJAX-Tab. Andere Templates können funktionieren, sollten aber zuerst in einer getrennten Testumgebung geprüft werden.
+Die Bildausgabe wurde mit Version 1.1.1 unter NOVA sowie OnvisTheme auf Basis NOVA 1.7.1 geprüft. Version 1.2.0 ergänzte den geschützten Impressum-Tab, Version 1.2.1 die globale Darstellung und Transparenz, Version 1.3.0 den vollständig lokalen Philosophie-Editor, Version 1.3.3 die Neucompilierung über JTLs tatsächlich aktive Backend-Smarty-Engine und Version 1.3.4 den zuverlässigen Editorstart im AJAX-Tab. Andere Templates können funktionieren, sollten aber zuerst in einer getrennten Testumgebung geprüft werden.
 
 ## Bewusste Grenzen
 
@@ -452,8 +452,8 @@ composer test:js
 composer analyse
 composer style
 bash scripts/build-release.sh
-unzip -t dist/MGD_AI_Kennzeichnung-2.1.4.zip
-shasum -a 256 dist/MGD_AI_Kennzeichnung-2.1.4.zip
+unzip -t dist/MGD_AI_Kennzeichnung-2.5.4.zip
+shasum -a 256 dist/MGD_AI_Kennzeichnung-2.5.4.zip
 ```
 
 Die Testumgebung umfasst PHP-Unit- und Integrationstests, JavaScript-Tests, statische PHP-Analyse, Formatprüfung, Strukturverträge und die Prüfung des installierbaren ZIP-Pakets.

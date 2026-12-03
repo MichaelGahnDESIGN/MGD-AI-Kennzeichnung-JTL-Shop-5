@@ -1,6 +1,6 @@
 {* Lokaler, CSRF-geschützter Darstellungstab ohne externe Ressourcen oder persistente Vorschauoptionen. *}
-<link rel="stylesheet" href="{$adminUrl|escape:'html':'UTF-8'}display.css?v=f504cb923700">
-<link rel="stylesheet" href="{$adminUrl|escape:'html':'UTF-8'}display-detail-preview.css?v=9709f247d723">
+<link rel="stylesheet" href="{$adminUrl|escape:'html':'UTF-8'}display.css?v=56f0ae502a77">
+<link rel="stylesheet" href="{$adminUrl|escape:'html':'UTF-8'}display-detail-preview.css?v=598d32877ba3">
 <script type="module" src="{$adminUrl|escape:'html':'UTF-8'}js/display-controls.mjs?v=711642bffb02"></script>
 <section class="mgd-display container-fluid" aria-labelledby="mgd-display-heading" data-mgd-display-root>
     <header class="mgd-display__header">
