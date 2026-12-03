@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## [2.5.3] - 2026-12-03
+
+- Dunkel-Modus: Fokusrahmen im Katalog gut sichtbar (Baukasten 1.21.6).
+
 ## [2.5.2] - 2026-12-03
 
 - Dunkel-Modus: Knöpfe auch unter der Maus gut lesbar (Baukasten 1.21.4).
