@@ -1,5 +1,9 @@
 # Änderungsprotokoll
 
+## [2.5.1] - 2026-12-03
+
+- Dunkel-Modus: alle Knöpfe und Schilder gut lesbar, Umschalter größer (Baukasten 1.21.2).
+
 ## [2.5.0] - 2026-12-03
 
 - Einheitliches MGD-Design mit Hell/Dunkel und Umschalter, Konto-Karte ganz oben (Baukasten 1.21.1).
