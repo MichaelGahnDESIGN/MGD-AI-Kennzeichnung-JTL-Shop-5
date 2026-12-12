@@ -44,6 +44,8 @@ final class JtlKit
         private readonly ?MediaCache $media = null,
         // Prüfwort Konto verbinden, '' = Datenordner (Tests)
         private readonly string $verifyDir = '',
+        // Pro läuft über eigenen Reiter "Lizenzen" (Theme)
+        private readonly bool $ownPro = false,
     ) {
         if (preg_match(self::PRODUCT_RE, $product) !== 1 || preg_match(self::VERSION_RE, $version) !== 1 || !is_dir($dataDir)) {
             throw new \InvalidArgumentException('Produkt, Version oder Datenordner ungültig.');
@@ -143,9 +145,10 @@ final class JtlKit
     // Konto verbinden (Kit 1.20), Ausweis aus install.json
     public function account(): Account
     {
-        $cred = Account::credentials((new JsonFileStore($this->file('install.json')))->load(), $this->product);
+        $st = (new JsonFileStore($this->file('install.json')))->load();
+        $cred = Account::credentials($st, $this->product);
 
-        return (new AccountFiles($this->dataDir, $this->verifyDir !== '' ? $this->verifyDir : $this->dataDir))->account($cred, $this->post);
+        return (new AccountFiles($this->dataDir, $this->verifyDir !== '' ? $this->verifyDir : $this->dataDir))->account($cred, $this->post, waiting: Account::reports($st));
     }
 
     public function noticeReader(): NoticeReader
@@ -161,7 +164,7 @@ final class JtlKit
 
         return new Dashboard($this->pluginName, $this->version, $this->product, $this->guard, $updates, $this->noticeReader(),
             $this->recommendations(), $this->license(), $this->installClient(), $this->media, ColorPicker::file($this->dataDir), $this->account(),
-            new JsonFileStore($this->file('install.json')), $this->domain);
+            new JsonFileStore($this->file('install.json')), $this->domain, $this->ownPro);
     }
 
     /**
