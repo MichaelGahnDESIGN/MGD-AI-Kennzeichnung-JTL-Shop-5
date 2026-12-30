@@ -73,10 +73,11 @@ Backend-Reiter **Updates** (MGD Update Client) auf Ihren Klick geprüft. Das
 Plugin installiert keine Updates automatisch; erforderlich bleibt der manuelle
 ZIP-Upload des geprüften Pakets.
 
-## Installation melden
+## Automatische Updates
 
-Ab Version 1.5.0 meldet sich das Plugin einmal bei theme.michael-gahn.de an
-und danach höchstens einmal am Tag. Gesendet werden nur:
+Automatische Updates sind ab Werk aus. Schalten Sie sie ein, meldet sich das
+Plugin einmal bei theme.michael-gahn.de an und danach höchstens einmal am Tag.
+Gesendet werden nur:
 
 - Plugin-Name und Version;
 - Shopsystem;
@@ -84,8 +85,8 @@ und danach höchstens einmal am Tag. Gesendet werden nur:
 - eine zufällige Installations-ID.
 
 Keine Kunden-, Bestell- oder Besucherdaten, keine Bilder. Abschalten:
-Reiter **Updates** öffnen, Haken bei **Installation bei Michael Gahn DESIGN
-melden** entfernen, speichern. Das Plugin läuft danach genauso weiter.
+Reiter **Übersicht** öffnen, Haken bei **Automatische Updates** entfernen,
+speichern. Das Plugin läuft danach genauso weiter.
 
 ## Protokollierung
 

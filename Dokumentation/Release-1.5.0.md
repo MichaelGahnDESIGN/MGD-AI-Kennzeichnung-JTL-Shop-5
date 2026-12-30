@@ -19,7 +19,7 @@
 - Es gibt keine neue Datenbankmigration.
 
 Kurztext in der Plugin-Beschreibung:
-„Meldet sich höchstens einmal am Tag bei theme.michael-gahn.de (Plugin, Version, Shopsystem, Domain, zufällige ID). Abschaltbar in den Einstellungen.“
+„Automatische Updates sind ab Werk aus. Nur wenn du sie einschaltest, meldet sich das Plugin höchstens einmal am Tag bei theme.michael-gahn.de (Plugin, Version, Shopsystem, Domain, zufällige ID).“
 
 ## Paket und Sicherheit
 

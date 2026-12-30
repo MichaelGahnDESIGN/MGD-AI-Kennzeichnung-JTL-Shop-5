@@ -79,7 +79,7 @@ try {
     $shopVersion = defined('APPLICATION_VERSION') ? constant('APPLICATION_VERSION') : '';
     $shopVersion = is_string($shopVersion) ? $shopVersion : '';
     $pluginDir = rtrim($oPlugin->getPaths()->getBasePath(), '/');
-    // Schalter Installation melden (null = kein Schalter, Seite läuft trotzdem)
+    // Schalter Automatische Updates (null = kein Schalter, Seite läuft trotzdem)
     $install = InstallReport::reporting(InstallReport::client($pluginDir));
     $page = UpdatesPageFactory::create(
         $pluginDir,

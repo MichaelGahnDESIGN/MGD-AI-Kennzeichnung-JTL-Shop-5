@@ -15,18 +15,19 @@ Update-Server `theme.michael-gahn.de` technisch **Server-IP** und Zeitpunkt
 der Anfrage erhalten. Updates erfolgen weiterhin per geprüftem, manuellem
 ZIP-Upload.
 
-### Installation melden (ab Version 1.5.0)
+### Automatische Updates
 
-Das Plugin meldet sich einmal bei `theme.michael-gahn.de` an und danach
-höchstens einmal am Tag. Gesendet werden nur Plugin-Name, Version,
+Automatische Updates sind ab Werk aus. Schalten Sie sie ein, meldet sich das
+Plugin einmal bei `theme.michael-gahn.de` an und danach höchstens einmal am
+Tag. Gesendet werden nur Plugin-Name, Version,
 Shopsystem, die Domain des Shops und eine zufällige Installations-ID. Dabei
 erhält der Server technisch auch die Server-IP des Shops. Es werden keine
 Kunden-, Bestell- oder Besucherdaten und keine Bilder gesendet.
 
 - Die Meldung läuft nur im Administrationsbereich und bei Installation,
   Aktivierung und Update, nie im Shop-Frontend.
-- Der Schalter **Installation bei Michael Gahn DESIGN melden** im Reiter
-  **Updates** ist ab Werk an und jederzeit abschaltbar. Abschalten löscht den
+- Der Schalter **Automatische Updates** steht im Reiter **Übersicht** und ist
+  ab Werk aus. Sie können ihn jederzeit wieder ausschalten. Abschalten löscht den
   Eintrag auf der Plattform; danach wird nichts mehr gesendet.
 - Einträge ohne Meldung seit 12 Monaten löscht die Plattform automatisch.
 - Das Plugin funktioniert immer voll weiter, auch wenn die Plattform nicht

@@ -18,7 +18,7 @@ use Plugin\MGD_AI_Kennzeichnung\Install\Transport;
 // Free-Lizenz Anmeldung, ohne echtes Netz
 final class InstallReportTest extends TestCase
 {
-    private const SHORT_TEXT = 'Meldet sich höchstens einmal am Tag bei theme.michael-gahn.de (Plugin, Version, Shopsystem, Domain, zufällige ID). Abschaltbar in den Einstellungen.';
+    private const SHORT_TEXT = 'Automatische Updates sind ab Werk aus. Nur wenn du sie einschaltest, meldet sich das Plugin höchstens einmal am Tag bei theme.michael-gahn.de (Plugin, Version, Shopsystem, Domain, zufällige ID).';
 
     #[Test]
     #[RunInSeparateProcess]

@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <jtlshopplugin>
     <Name>MGD AI Kennzeichnung</Name>
-    <Description>Kennzeichnet KI-generierte Inhalte transparent im JTL-Shop. Meldet sich höchstens einmal am Tag bei theme.michael-gahn.de (Plugin, Version, Shopsystem, Domain, zufällige ID). Abschaltbar in den Einstellungen.</Description>
+    <Description>Kennzeichnet KI-generierte Inhalte transparent im JTL-Shop. Automatische Updates sind ab Werk aus. Nur wenn du sie einschaltest, meldet sich das Plugin höchstens einmal am Tag bei theme.michael-gahn.de (Plugin, Version, Shopsystem, Domain, zufällige ID).</Description>
     <Author>Michael Gahn DESIGN</Author>
     <URL>https://Michael-Gahn.de</URL>
     <XMLVersion>100</XMLVersion>
     <MinShopVersion>5.7.2</MinShopVersion>
     <PluginID>MGD_AI_Kennzeichnung</PluginID>
     <CreateDate>2026-08-12</CreateDate>
-    <Version>2.5.11</Version>
+    <Version>2.5.12</Version>
     <Install>
         <Portlets>
             <Portlet>

@@ -16,7 +16,7 @@
 Transparente Kennzeichnungen für KI-generierte und KI-bearbeitete Bilder – direkt in JTL-Shop 5, ohne die Originalbilder zu verändern und ohne Bilddaten an externe KI-Dienste zu senden.
 
 > **Aktueller Paketstand:** 2.1.4 – aktueller Baukasten, einheitliche Version
-> **Hinweis:** Meldet sich höchstens einmal am Tag bei theme.michael-gahn.de (Plugin, Version, Shopsystem, Domain, zufällige ID). Abschaltbar in den Einstellungen.
+> **Hinweis:** Automatische Updates sind ab Werk aus. Nur wenn du sie einschaltest, meldet sich das Plugin höchstens einmal am Tag bei theme.michael-gahn.de (Plugin, Version, Shopsystem, Domain, zufällige ID).
 > **Download:** [Release 2.1.4 mit Installations-ZIP und Prüfsumme](https://github.com/MichaelGahnDESIGN/MGD-AI-Kennzeichnung-JTL-Shop-5/releases/tag/v2.1.4). Bestehende Shops müssen separat aktualisiert werden.
 > **Voraussetzungen:** JTL-Shop 5.7.2, PHP 8.1 oder neuer, NOVA oder ein kompatibles NOVA-basiertes Template
 > **Prüfstand:** Die lokalen Prüfungen und der gesonderte Installationsstand sind in [Release 1.5.0](Dokumentation/Release-1.5.0.md) dokumentiert. Eine Veröffentlichung aktualisiert bestehende Shops nicht automatisch.
@@ -166,10 +166,11 @@ Die Galerie bietet:
 - erneuten Bildscan;
 - getrennte Prüfung veralteter Fundstellen.
 
-### Installation melden (ab Version 1.5.0)
+### Automatische Updates
 
-Das Plugin meldet sich einmal bei theme.michael-gahn.de an. Danach meldet es
-sich höchstens einmal am Tag. Gesendet werden nur:
+Automatische Updates sind ab Werk aus. Schalten Sie sie ein, meldet sich das
+Plugin einmal bei theme.michael-gahn.de an und danach höchstens einmal am Tag.
+Gesendet werden nur:
 
 - der Plugin-Name;
 - die Version;
@@ -180,11 +181,11 @@ sich höchstens einmal am Tag. Gesendet werden nur:
 Es werden keine Kunden-, Bestell- oder Besucherdaten gesendet und keine Bilder.
 Die Meldung läuft nur im Administrationsbereich, nie im Shop-Frontend.
 
-So schalten Sie die Meldung ab:
+So schalten Sie automatische Updates wieder aus:
 
 1. Im JTL-Backend das Plugin öffnen.
 2. Den Reiter **Übersicht** öffnen.
-3. Den Haken bei **Installation bei Michael Gahn DESIGN melden** entfernen und
+3. Den Haken bei **Automatische Updates** entfernen und
    speichern.
 
 Danach sendet das Plugin nichts mehr, und der Eintrag auf theme.michael-gahn.de
@@ -302,8 +303,8 @@ globale Shopwerte.
 
 Ab Version 1.6.0 gibt es im Backend zwei neue Reiter:
 
-1. **Übersicht:** Version, Updates, Weitere Plugins und der Schalter
-   **Installation bei Michael Gahn DESIGN melden** auf einer Seite.
+1. **Übersicht:** Version, Weitere Plugins und der Schalter
+   **Automatische Updates** auf einer Seite.
 2. **Weitere Plugins:** andere Plugins von Michael Gahn DESIGN für JTL-Shop 5.
 
 Ab Version 1.6.1 zeigt **Weitere Plugins** Karten mit Bild, Kategorie und den
@@ -333,7 +334,7 @@ Der frühere Reiter **Updates** ist weg. Der Update-Bereich steht jetzt in der
 
 1. Öffnen Sie im Backend **Plugins → MGD AI Kennzeichnung → Übersicht**.
 2. Klicken Sie **Jetzt nach Updates suchen**. Erst dieser Klick ruft den Update-Server ab.
-3. Wollen Sie das regelmäßig, setzen Sie das Häkchen **Update-Prüfung einschalten** und klicken **Speichern**. Standard ist aus.
+3. Wollen Sie das regelmäßig, setzen Sie das Häkchen **Automatische Updates** und klicken **Speichern**. Standard ist aus.
 4. Gibt es ein Update: Häkchen setzen und **Paket herunterladen und prüfen** klicken.
 5. Klicken Sie **Geprüftes Paket als ZIP speichern**.
 6. Machen Sie eine Datensicherung des Shops.

@@ -6,7 +6,7 @@
 
 - Besucher- und Kundendaten werden laut Code nicht an andere Stellen gesendet. Es gehen auch keine Bilder an einen KI-Dienst.
 - Aus der Verwaltung heraus spricht das Plugin mit theme.michael-gahn.de.
-- Die Meldung „Installation melden“ ist **ab Werk eingeschaltet**.
+- Automatische Updates sind **ab Werk aus**. Erst wenn du sie einschaltest, meldet sich das Plugin bei theme.michael-gahn.de.
 
 ## Welche Daten werden gespeichert?
 
@@ -29,10 +29,10 @@ Alle Verbindungen in dieser Tabelle startet der Server deines Shops. Die Gegenst
 
 | Zweck und Zeitpunkt | Ziel-Adresse | Gesendete Angaben |
 |---|---|---|
-| Installation melden: beim Installieren, Aktivieren, Aktualisieren, dann höchstens 1x am Tag in der Verwaltung | `https://theme.michael-gahn.de/api/v1/updates/mgd-ai-kennzeichnung.json` | Installations-ID, Shopsystem, Shop-Domain, Plugin-Version, später zusätzlich der vergebene Schlüssel |
+| Automatische Updates, nur wenn du sie einschaltest: beim Einschalten, Installieren, Aktivieren, Aktualisieren, dann höchstens 1x am Tag in der Verwaltung | `https://theme.michael-gahn.de/api/v1/updates/mgd-ai-kennzeichnung.json` | Installations-ID, Shopsystem, Shop-Domain, Plugin-Version, später zusätzlich der vergebene Schlüssel |
 | Abmelden: Schalter aus oder Deinstallation | `https://theme.michael-gahn.de/api/v1/installs` | Produktname, Installations-ID, Schlüssel |
-| Update-Prüfung | `https://theme.michael-gahn.de/plugin-updates/mgd-ai-kennzeichnung.json` | keine Shopdaten |
-| Update herunterladen, nur auf Klick | github.com | keine Shopdaten |
+| Klick auf „Jetzt prüfen“ (geht auch mit ausgeschaltetem Schalter) | `https://theme.michael-gahn.de/plugin-updates/mgd-ai-kennzeichnung.json` | keine Shopdaten |
+| Update herunterladen, nur auf Klick | `https://theme.michael-gahn.de/download/paket/…`, ersatzweise `github.com` | keine Shopdaten |
 | Liste „Weitere Plugins“ samt Bildern | `https://theme.michael-gahn.de/api/v1/recommendations/jtl5.json` | keine Shopdaten |
 | Konto verbinden: Statusabfrage in der Übersicht, Verbinden und Trennen | `https://theme.michael-gahn.de/api/connect/…` | Produktname, Installations-ID, Schlüssel. Beim Verbinden ruft die Plattform zur Bestätigung deinen Shop auf. |
 
@@ -40,7 +40,7 @@ Alle Verbindungen in dieser Tabelle startet der Server deines Shops. Die Gegenst
 - Eine Feedback-Funktion wurde im Code nicht gefunden.
 - Schriften oder Skripte von fremden Netzwerken (CDN) wurden im Code nicht gefunden.
 
-**Abschalten:** In der Verwaltung des Plugins den Schalter „Installation melden“ ausschalten. Dann wird der Eintrag gelöscht und nicht mehr gemeldet. Die anderen Abfragen oben bleiben möglich.
+**Abschalten:** In der Verwaltung des Plugins den Schalter „Automatische Updates“ ausschalten. Dann wird der Eintrag gelöscht und nicht mehr gemeldet. Die anderen Abfragen oben bleiben möglich.
 
 ## Cookies und Browser-Speicher
 
